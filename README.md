@@ -4,7 +4,7 @@
 <p align="center">I'm an aspiring Fullstack Developer from Australia!
 I'm also currently doing my BS in Computer Science and Physics while working on other projects.
 I currently passionate and interested in Web and App development, AI, and just building cool stuff.
-When I'm not developing and building things, you can find me on YouTube learning, watching anime, gyming, running, or gaming.</p>
+When I'm not developing and building things, you can find me on YouTube learning, gyming, running</p>
 
 
 ### 📖 What am currently learning
